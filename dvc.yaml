@@ -1,0 +1,22 @@
+stages:
+  preparation:
+    cmd: python pipeline.py prepare
+    deps:
+      - audit.py
+      - pipeline.py
+      - data/parc_internet.xlsx
+    outs:
+      - build/observations.csv
+  evaluation:
+    cmd: python pipeline.py evaluate
+    deps:
+      - audit.py
+      - pipeline.py
+      - data/parc_internet.xlsx
+      - build/observations.csv
+    params:
+      - evaluation
+      - model
+    outs:
+      - build/evaluation.json
+      - build/rejeu.csv

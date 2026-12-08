@@ -1,0 +1,4 @@
+name: fibre-maroc
+entry_points:
+  main:
+    command: "dvc repro"

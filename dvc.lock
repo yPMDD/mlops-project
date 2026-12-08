@@ -1,0 +1,58 @@
+schema: '2.0'
+stages:
+  preparation:
+    cmd: python pipeline.py prepare
+    deps:
+    - path: audit.py
+      hash: md5
+      md5: 16b059cd1e1fd58712ae948aa5ae81fe
+      size: 5092
+    - path: data/parc_internet.xlsx
+      hash: md5
+      md5: 749cbcc8d966145686e95d819a91d615
+      size: 21949
+    - path: pipeline.py
+      hash: md5
+      md5: f02ad132cc41d4cfeddfc79bde4de411
+      size: 10300
+    outs:
+    - path: build/observations.csv
+      hash: md5
+      md5: 7c0d898e4e2dc95b1bdc87bf2a5db5eb
+      size: 1649
+  evaluation:
+    cmd: python pipeline.py evaluate
+    deps:
+    - path: audit.py
+      hash: md5
+      md5: 16b059cd1e1fd58712ae948aa5ae81fe
+      size: 5092
+    - path: build/observations.csv
+      hash: md5
+      md5: 7c0d898e4e2dc95b1bdc87bf2a5db5eb
+      size: 1649
+    - path: data/parc_internet.xlsx
+      hash: md5
+      md5: 749cbcc8d966145686e95d819a91d615
+      size: 21949
+    - path: pipeline.py
+      hash: md5
+      md5: f02ad132cc41d4cfeddfc79bde4de411
+      size: 10300
+    params:
+      params.yaml:
+        evaluation:
+          train_quarters: 24
+          test_quarters: 4
+        model:
+          alpha: 1.0
+          growth_window: 4
+    outs:
+    - path: build/evaluation.json
+      hash: md5
+      md5: 9c723c9257a95752ca90ad0c254cc1f9
+      size: 1058
+    - path: build/rejeu.csv
+      hash: md5
+      md5: 9940d8a3e1f8e4d1bc6fc4883c40a3ca
+      size: 1182

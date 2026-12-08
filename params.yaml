@@ -1,0 +1,6 @@
+evaluation:
+  train_quarters: 24
+  test_quarters: 4
+model:
+  alpha: 1.0
+  growth_window: 4

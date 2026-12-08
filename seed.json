@@ -1,0 +1,616 @@
+{
+  "source": "https://data.gov.ma/data/fr/dataset/parc-de-l-internet-2006-2022",
+  "sha256": "196113aa5ef3add6bb428923630d2ad44b3fac21cfc300315e1c2628d9f0c8ad",
+  "latest": {
+    "quarter": "2026Q3",
+    "ftth": 1645726,
+    "adsl": 1303000
+  },
+  "series": [
+    {
+      "quarter": "2006Q1",
+      "ftth": null,
+      "adsl": 302000
+    },
+    {
+      "quarter": "2006Q2",
+      "ftth": null,
+      "adsl": 332000
+    },
+    {
+      "quarter": "2006Q3",
+      "ftth": null,
+      "adsl": 348000
+    },
+    {
+      "quarter": "2006Q4",
+      "ftth": null,
+      "adsl": 391000
+    },
+    {
+      "quarter": "2007Q1",
+      "ftth": null,
+      "adsl": 425000
+    },
+    {
+      "quarter": "2007Q2",
+      "ftth": null,
+      "adsl": 445000
+    },
+    {
+      "quarter": "2007Q3",
+      "ftth": null,
+      "adsl": 450000
+    },
+    {
+      "quarter": "2007Q4",
+      "ftth": null,
+      "adsl": 476000
+    },
+    {
+      "quarter": "2008Q1",
+      "ftth": null,
+      "adsl": 488000
+    },
+    {
+      "quarter": "2008Q2",
+      "ftth": null,
+      "adsl": 488000
+    },
+    {
+      "quarter": "2008Q3",
+      "ftth": null,
+      "adsl": 483000
+    },
+    {
+      "quarter": "2008Q4",
+      "ftth": null,
+      "adsl": 483000
+    },
+    {
+      "quarter": "2009Q1",
+      "ftth": null,
+      "adsl": 489000
+    },
+    {
+      "quarter": "2009Q2",
+      "ftth": null,
+      "adsl": 489000
+    },
+    {
+      "quarter": "2009Q3",
+      "ftth": null,
+      "adsl": 476000
+    },
+    {
+      "quarter": "2009Q4",
+      "ftth": null,
+      "adsl": 475000
+    },
+    {
+      "quarter": "2010Q1",
+      "ftth": null,
+      "adsl": 479000
+    },
+    {
+      "quarter": "2010Q2",
+      "ftth": null,
+      "adsl": 480000
+    },
+    {
+      "quarter": "2010Q3",
+      "ftth": null,
+      "adsl": 482000
+    },
+    {
+      "quarter": "2010Q4",
+      "ftth": null,
+      "adsl": 498000
+    },
+    {
+      "quarter": "2011Q1",
+      "ftth": null,
+      "adsl": 515000
+    },
+    {
+      "quarter": "2011Q2",
+      "ftth": null,
+      "adsl": 527000
+    },
+    {
+      "quarter": "2011Q3",
+      "ftth": null,
+      "adsl": 551000
+    },
+    {
+      "quarter": "2011Q4",
+      "ftth": null,
+      "adsl": 590000
+    },
+    {
+      "quarter": "2012Q1",
+      "ftth": null,
+      "adsl": 611000
+    },
+    {
+      "quarter": "2012Q2",
+      "ftth": null,
+      "adsl": 629000
+    },
+    {
+      "quarter": "2012Q3",
+      "ftth": null,
+      "adsl": 647000
+    },
+    {
+      "quarter": "2012Q4",
+      "ftth": null,
+      "adsl": 682000
+    },
+    {
+      "quarter": "2013Q1",
+      "ftth": null,
+      "adsl": 723000
+    },
+    {
+      "quarter": "2013Q2",
+      "ftth": null,
+      "adsl": 753000
+    },
+    {
+      "quarter": "2013Q3",
+      "ftth": null,
+      "adsl": 788000
+    },
+    {
+      "quarter": "2013Q4",
+      "ftth": null,
+      "adsl": 836000
+    },
+    {
+      "quarter": "2014Q1",
+      "ftth": null,
+      "adsl": 887000
+    },
+    {
+      "quarter": "2014Q2",
+      "ftth": null,
+      "adsl": 922000
+    },
+    {
+      "quarter": "2014Q3",
+      "ftth": null,
+      "adsl": 943000
+    },
+    {
+      "quarter": "2014Q4",
+      "ftth": null,
+      "adsl": 983000
+    },
+    {
+      "quarter": "2015Q1",
+      "ftth": null,
+      "adsl": 1028000
+    },
+    {
+      "quarter": "2015Q2",
+      "ftth": null,
+      "adsl": 1066000
+    },
+    {
+      "quarter": "2015Q3",
+      "ftth": null,
+      "adsl": 1087000
+    },
+    {
+      "quarter": "2015Q4",
+      "ftth": 2702,
+      "adsl": 1132000
+    },
+    {
+      "quarter": "2016Q1",
+      "ftth": 3905,
+      "adsl": 1169000
+    },
+    {
+      "quarter": "2016Q2",
+      "ftth": 5531,
+      "adsl": 1190000
+    },
+    {
+      "quarter": "2016Q3",
+      "ftth": 7587,
+      "adsl": 1195000
+    },
+    {
+      "quarter": "2016Q4",
+      "ftth": 10657,
+      "adsl": 1229000
+    },
+    {
+      "quarter": "2017Q1",
+      "ftth": 15376,
+      "adsl": 1268000
+    },
+    {
+      "quarter": "2017Q2",
+      "ftth": 22407,
+      "adsl": 1282000
+    },
+    {
+      "quarter": "2017Q3",
+      "ftth": 29109,
+      "adsl": 1288000
+    },
+    {
+      "quarter": "2017Q4",
+      "ftth": 36347,
+      "adsl": 1325000
+    },
+    {
+      "quarter": "2018Q1",
+      "ftth": 47868,
+      "adsl": 1353000
+    },
+    {
+      "quarter": "2018Q2",
+      "ftth": 58023,
+      "adsl": 1386000
+    },
+    {
+      "quarter": "2018Q3",
+      "ftth": 63522,
+      "adsl": 1396000
+    },
+    {
+      "quarter": "2018Q4",
+      "ftth": 73169,
+      "adsl": 1418000
+    },
+    {
+      "quarter": "2019Q1",
+      "ftth": 83815,
+      "adsl": 1439000
+    },
+    {
+      "quarter": "2019Q2",
+      "ftth": 95087,
+      "adsl": 1448000
+    },
+    {
+      "quarter": "2019Q3",
+      "ftth": 104924,
+      "adsl": 1461000
+    },
+    {
+      "quarter": "2019Q4",
+      "ftth": 121237,
+      "adsl": 1476000
+    },
+    {
+      "quarter": "2020Q1",
+      "ftth": 138816,
+      "adsl": 1497000
+    },
+    {
+      "quarter": "2020Q2",
+      "ftth": 159760,
+      "adsl": 1574000
+    },
+    {
+      "quarter": "2020Q3",
+      "ftth": 181508,
+      "adsl": 1588000
+    },
+    {
+      "quarter": "2020Q4",
+      "ftth": 218035,
+      "adsl": 1602000
+    },
+    {
+      "quarter": "2021Q1",
+      "ftth": 251412,
+      "adsl": 1604000
+    },
+    {
+      "quarter": "2021Q2",
+      "ftth": 286186,
+      "adsl": 1595000
+    },
+    {
+      "quarter": "2021Q3",
+      "ftth": 330185,
+      "adsl": 1588000
+    },
+    {
+      "quarter": "2021Q4",
+      "ftth": 384390,
+      "adsl": 1598000
+    },
+    {
+      "quarter": "2022Q1",
+      "ftth": 445421,
+      "adsl": 1595000
+    },
+    {
+      "quarter": "2022Q2",
+      "ftth": 493582,
+      "adsl": 1577000
+    },
+    {
+      "quarter": "2022Q3",
+      "ftth": 537878,
+      "adsl": 1556000
+    },
+    {
+      "quarter": "2022Q4",
+      "ftth": 611032,
+      "adsl": 1556000
+    },
+    {
+      "quarter": "2023Q1",
+      "ftth": 680321,
+      "adsl": 1549000
+    },
+    {
+      "quarter": "2023Q2",
+      "ftth": 729929,
+      "adsl": 1549000
+    },
+    {
+      "quarter": "2023Q3",
+      "ftth": 773917,
+      "adsl": 1565000
+    },
+    {
+      "quarter": "2023Q4",
+      "ftth": 844876,
+      "adsl": 1588000
+    },
+    {
+      "quarter": "2024Q1",
+      "ftth": 918580,
+      "adsl": 1607000
+    },
+    {
+      "quarter": "2024Q2",
+      "ftth": 952816,
+      "adsl": 1583000
+    },
+    {
+      "quarter": "2024Q3",
+      "ftth": 989640,
+      "adsl": 1582000
+    },
+    {
+      "quarter": "2024Q4",
+      "ftth": 1060267,
+      "adsl": 1590000
+    },
+    {
+      "quarter": "2025Q1",
+      "ftth": 1127029,
+      "adsl": 1595000
+    },
+    {
+      "quarter": "2025Q2",
+      "ftth": 1205368,
+      "adsl": 1546000
+    },
+    {
+      "quarter": "2025Q3",
+      "ftth": 1293894,
+      "adsl": 1485000
+    },
+    {
+      "quarter": "2025Q4",
+      "ftth": 1408774,
+      "adsl": 1444000
+    },
+    {
+      "quarter": "2026Q1",
+      "ftth": 1495409,
+      "adsl": 1400000
+    },
+    {
+      "quarter": "2026Q2",
+      "ftth": 1586173,
+      "adsl": 1344000
+    },
+    {
+      "quarter": "2026Q3",
+      "ftth": 1645726,
+      "adsl": 1303000
+    }
+  ],
+  "forecast": {
+    "quarter": "2026Q4",
+    "value": 1733684,
+    "method": "tendance_4t",
+    "based_on": "2026Q3",
+    "issued_at": "2026-12-08T02:16:55+00:00",
+    "release": "196113aa5ef3"
+  },
+  "issued": [],
+  "verified": [],
+  "mae": {
+    "test": {
+      "dernier_parc": 87958.0,
+      "tendance_4t": 19071.88,
+      "ridge": 24514.07
+    },
+    "validation": {
+      "dernier_parc": 60231.81,
+      "tendance_4t": 15943.2,
+      "ridge": 15647.7
+    }
+  },
+  "counts": {
+    "validation": 16,
+    "test": 4
+  },
+  "replay": [
+    {
+      "trimestre": "2021Q4",
+      "reel": 384390,
+      "dernier_parc": 330185.0,
+      "tendance_4t": 367354.25,
+      "ridge": 380134.55,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2022Q1",
+      "reel": 445421,
+      "dernier_parc": 384390.0,
+      "tendance_4t": 425978.75,
+      "ridge": 443102.6,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2022Q2",
+      "reel": 493582,
+      "dernier_parc": 445421.0,
+      "tendance_4t": 493923.25,
+      "ridge": 513849.24,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2022Q3",
+      "reel": 537878,
+      "dernier_parc": 493582.0,
+      "tendance_4t": 545431.0,
+      "ridge": 553083.07,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2022Q4",
+      "reel": 611032,
+      "dernier_parc": 537878.0,
+      "tendance_4t": 589801.25,
+      "ridge": 588722.68,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2023Q1",
+      "reel": 680321,
+      "dernier_parc": 611032.0,
+      "tendance_4t": 667692.5,
+      "ridge": 682329.5,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2023Q2",
+      "reel": 729929,
+      "dernier_parc": 680321.0,
+      "tendance_4t": 739046.0,
+      "ridge": 751217.28,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2023Q3",
+      "reel": 773917,
+      "dernier_parc": 729929.0,
+      "tendance_4t": 789015.75,
+      "ridge": 789884.8,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2023Q4",
+      "reel": 844876,
+      "dernier_parc": 773917.0,
+      "tendance_4t": 832926.75,
+      "ridge": 824730.0,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2024Q1",
+      "reel": 918580,
+      "dernier_parc": 844876.0,
+      "tendance_4t": 903337.0,
+      "ridge": 909956.65,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2024Q2",
+      "reel": 952816,
+      "dernier_parc": 918580.0,
+      "tendance_4t": 978144.75,
+      "ridge": 987458.09,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2024Q3",
+      "reel": 989640,
+      "dernier_parc": 952816.0,
+      "tendance_4t": 1008537.75,
+      "ridge": 1007994.81,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2024Q4",
+      "reel": 1060267,
+      "dernier_parc": 989640.0,
+      "tendance_4t": 1043570.75,
+      "ridge": 1037884.6,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2025Q1",
+      "reel": 1127029,
+      "dernier_parc": 1060267.0,
+      "tendance_4t": 1114114.75,
+      "ridge": 1119489.85,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2025Q2",
+      "reel": 1205368,
+      "dernier_parc": 1127029.0,
+      "tendance_4t": 1179141.25,
+      "ridge": 1185236.09,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2025Q3",
+      "reel": 1293894,
+      "dernier_parc": 1205368.0,
+      "tendance_4t": 1268506.0,
+      "ridge": 1278970.65,
+      "phase": "validation"
+    },
+    {
+      "trimestre": "2025Q4",
+      "reel": 1408774,
+      "dernier_parc": 1293894.0,
+      "tendance_4t": 1369957.5,
+      "ridge": 1384225.14,
+      "phase": "test"
+    },
+    {
+      "trimestre": "2026Q1",
+      "reel": 1495409,
+      "dernier_parc": 1408774.0,
+      "tendance_4t": 1495900.75,
+      "ridge": 1518893.27,
+      "phase": "test"
+    },
+    {
+      "trimestre": "2026Q2",
+      "reel": 1586173,
+      "dernier_parc": 1495409.0,
+      "tendance_4t": 1587504.0,
+      "ridge": 1593790.62,
+      "phase": "test"
+    },
+    {
+      "trimestre": "2026Q3",
+      "reel": 1645726,
+      "dernier_parc": 1586173.0,
+      "tendance_4t": 1681374.25,
+      "ridge": 1688131.53,
+      "phase": "test"
+    }
+  ],
+  "decision": "Ridge ne franchit pas les critères de promotion sur les deux fenêtres.",
+  "tracking": null
+}

@@ -1,0 +1,36 @@
+{
+  "sha256": "196113aa5ef3add6bb428923630d2ad44b3fac21cfc300315e1c2628d9f0c8ad",
+  "trimestres": 83,
+  "observations_ftth": 44,
+  "observations_adsl": 83,
+  "premier_ftth": "2015Q4",
+  "dernier_trimestre": "2026Q3",
+  "validation": 16,
+  "test": 4,
+  "mae": {
+    "test": {
+      "dernier_parc": 87958.0,
+      "tendance_4t": 19071.88,
+      "ridge": 24514.07
+    },
+    "validation": {
+      "dernier_parc": 60231.81,
+      "tendance_4t": 15943.2,
+      "ridge": 15647.7
+    }
+  },
+  "choix_sur_validation": "ridge",
+  "prochain_trimestre": "2026Q4",
+  "previsions": {
+    "dernier_parc": 1645726,
+    "tendance_4t": 1733684,
+    "ridge": 1722157
+  },
+  "python": "3.11.9",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "openpyxl": "3.1.2"
+  }
+}

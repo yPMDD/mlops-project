@@ -1,0 +1,12 @@
+.git
+.dvc
+state
+.verification
+build
+data/*
+!data/parc_internet.xlsx
+resultats
+**/__pycache__
+**/node_modules
+**/dist
+.venv

@@ -1,0 +1,52 @@
+name: Vérifications et images
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: python -m pip install -r requirements.txt -r requirements-pipeline.txt
+      - run: python -m dvc repro
+      - run: npm ci && npm run build
+        working-directory: frontend
+      - run: python -m unittest discover -s tests -v
+      - run: python pipeline.py refresh --input data/parc_internet.xlsx
+      - run: docker buildx build --load --provenance=false --sbom=false --target serving -t fibre-maroc-api:ci .
+      - run: docker buildx build --load --provenance=false --sbom=false --target pipeline -t fibre-maroc-pipeline:ci .
+      - name: Tester le conteneur
+        run: |
+          docker run --rm -d --name fibre-ci -p 127.0.0.1:8000:8000 fibre-maroc-api:ci
+          trap 'docker stop fibre-ci' EXIT
+          curl --fail --retry 10 --retry-connrefused http://127.0.0.1:8000/ready
+          curl --fail http://127.0.0.1:8000/api/v1/observatoire > /dev/null
+      - uses: helm/kind-action@v1
+        with:
+          cluster_name: fibre-ci
+      - name: Vérifier le déploiement et le retour arrière
+        run: |
+          docker tag fibre-maroc-api:ci fibre-maroc-api:1.0.0
+          docker tag fibre-maroc-api:ci fibre-maroc-api:ci-rollout
+          docker tag fibre-maroc-pipeline:ci fibre-maroc-pipeline:1.0.0
+          platform=$(docker version --format '{{.Server.Os}}/{{.Server.Arch}}')
+          docker image save --platform "$platform" --output /tmp/fibre-images.tar fibre-maroc-api:1.0.0 fibre-maroc-api:ci-rollout fibre-maroc-pipeline:1.0.0
+          kind load image-archive /tmp/fibre-images.tar --name fibre-ci
+          kubectl apply -f deploy/kubernetes.yaml
+          kubectl -n fibre-maroc rollout status deployment/fibre-api --timeout=180s
+          kubectl -n fibre-maroc port-forward service/fibre-api 8000:80 > /tmp/fibre-proxy.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          curl --fail --retry 10 --retry-connrefused http://127.0.0.1:8000/ready
+          kubectl -n fibre-maroc set image deployment/fibre-api api=fibre-maroc-api:ci-rollout
+          kubectl -n fibre-maroc rollout status deployment/fibre-api --timeout=180s
+          kubectl -n fibre-maroc rollout undo deployment/fibre-api
+          kubectl -n fibre-maroc rollout status deployment/fibre-api --timeout=180s
+          test "$(kubectl -n fibre-maroc get deployment fibre-api -o jsonpath='{.spec.template.spec.containers[0].image}')" = "fibre-maroc-api:1.0.0"
